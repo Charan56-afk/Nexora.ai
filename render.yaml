@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: nexora-ai
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python server.py
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
